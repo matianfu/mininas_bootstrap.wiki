@@ -3,6 +3,8 @@
 
 # Commands
 
+## mininas_pool_make_volume
+
 ```
 mininas_pool_make_volume -p <pool number> -d <data mode> <slot number, 1..n>
 
@@ -18,6 +20,7 @@ eg: mininas_pool_make_volume -d single 1 2
 
 该命令执行如果成功，会自动enable pool，包括开机自动运行，并自动mount新建的pool。
 
+## mininas_pool_add_device
 ```
 mininas_pool_add_device -p <pool number> <slot number, 1..n>
 
@@ -26,10 +29,7 @@ eg: mininas_pool_add_device 1 2
 
 * -p: 指定pool编号，不写默认1
 
-`mininas_pool_remove_device`
-
-(Not used now)
-
+## mininas_pool_replace
 ```
 mininas_pool_replace -p <pool number> -r '<missing devid, 1..n>' <slot number, 1..n>
 mininas_pool_replace -p <pool number> -r "<missing devid, 1..n>" <slot number, 1..n>
@@ -42,6 +42,8 @@ eg: mininas_pool_replace -r "1 2" 3 4
 * -r: 指定被替换的磁盘的devid，注意不是slot number或者其他id，此时只有devid可用，在volume的missing文件夹内，是文件夹名或者符号链名（如果是符号链，指向的是文件夹）
 
 单双引号均可，中间的数字用空格分割；
+
+## mininas_pool_disable
 
 ```
 mininas_pool_disable <pool number>
