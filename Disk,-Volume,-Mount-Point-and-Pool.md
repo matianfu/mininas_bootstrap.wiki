@@ -246,12 +246,12 @@ root@winsuntech:/mnt/snapshot# tree
 │           │       └── path
 │           ├── ready-by-devid
 │           │   └── 1
-│           ├── state
-│           ├── total
+│           ├── state      <-- missing or ready
+│           ├── total      <-- total device numbers
 │           ├── usage
-│           │   ├── data
-│           │   ├── metadata
-│           │   └── systemdata
+│           │   ├── data             <-- data mode, single, raid0, raid1 etc.
+│           │   ├── metadata         <-- metadata mode
+│           │   └── systemdata       <-- systemdata mode
 │           └── uuid
 └── volumes
     ├── 63c3ee3d-f6e1-4049-b3b2-ba9bfba00077
