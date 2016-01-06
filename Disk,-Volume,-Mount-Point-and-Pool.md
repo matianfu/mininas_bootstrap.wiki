@@ -105,3 +105,161 @@ root@winsuntech:/run/mininas/dvm# tree
 
 23 directories, 38 files
 ```
+
+Expanded (All Symlinks Followed)
+
+```
+root@winsuntech:/mnt/snapshot# tree
+.
+├── chassis
+│   ├── 1
+│   │   ├── disk
+│   │   │   ├── id_ata_rotation_rate_rpm
+│   │   │   ├── id_ata_sata
+│   │   │   ├── id_ata_sata_signal_rate_gen1
+│   │   │   ├── id_ata_sata_signal_rate_gen2
+│   │   │   ├── id_model
+│   │   │   ├── id_revision
+│   │   │   ├── id_serial_short
+│   │   │   └── id_wwn
+│   │   ├── fs
+│   │   │   ├── btrfs_devid
+│   │   │   ├── btrfs_dev_size
+│   │   │   ├── btrfs_dev_used
+│   │   │   ├── id_btrfs_ready
+│   │   │   ├── id_fs_type
+│   │   │   ├── id_fs_usage
+│   │   │   ├── id_fs_uuid
+│   │   │   └── id_fs_uuid_sub
+│   │   ├── mounted
+│   │   └── path
+│   └── 2
+│       ├── disk
+│       │   ├── id_ata_rotation_rate_rpm
+│       │   ├── id_ata_sata
+│       │   ├── id_ata_sata_signal_rate_gen1
+│       │   ├── id_ata_sata_signal_rate_gen2
+│       │   ├── id_model
+│       │   ├── id_revision
+│       │   ├── id_serial_short
+│       │   └── id_wwn
+│       ├── fs
+│       │   ├── btrfs_devid
+│       │   ├── btrfs_dev_size
+│       │   ├── btrfs_dev_used
+│       │   ├── id_btrfs_ready
+│       │   ├── id_fs_type
+│       │   ├── id_fs_usage
+│       │   ├── id_fs_uuid
+│       │   └── id_fs_uuid_sub
+│       ├── mounted
+│       └── path
+├── pools
+│   └── 1
+│       ├── autostart
+│       ├── enabled
+│       ├── mounted
+│       ├── mountpoint
+│       ├── root
+│       ├── type
+│       ├── uuid
+│       └── volume
+│           ├── missing
+│           ├── ready
+│           │   └── 1
+│           │       ├── disk
+│           │       │   ├── id_ata_rotation_rate_rpm
+│           │       │   ├── id_ata_sata
+│           │       │   ├── id_ata_sata_signal_rate_gen1
+│           │       │   ├── id_ata_sata_signal_rate_gen2
+│           │       │   ├── id_model
+│           │       │   ├── id_revision
+│           │       │   ├── id_serial_short
+│           │       │   └── id_wwn
+│           │       ├── fs
+│           │       │   ├── btrfs_devid
+│           │       │   ├── btrfs_dev_size
+│           │       │   ├── btrfs_dev_used
+│           │       │   ├── id_btrfs_ready
+│           │       │   ├── id_fs_type
+│           │       │   ├── id_fs_usage
+│           │       │   ├── id_fs_uuid
+│           │       │   └── id_fs_uuid_sub
+│           │       ├── mounted
+│           │       └── path
+│           ├── ready-by-devid
+│           │   └── 1
+│           ├── state
+│           ├── total
+│           ├── usage
+│           │   ├── data
+│           │   ├── metadata
+│           │   └── systemdata
+│           └── uuid
+└── volumes
+    ├── 63c3ee3d-f6e1-4049-b3b2-ba9bfba00077
+    │   ├── missing
+    │   │   └── 1
+    │   ├── ready
+    │   │   └── 2
+    │   │       ├── disk
+    │   │       │   ├── id_ata_rotation_rate_rpm
+    │   │       │   ├── id_ata_sata
+    │   │       │   ├── id_ata_sata_signal_rate_gen1
+    │   │       │   ├── id_ata_sata_signal_rate_gen2
+    │   │       │   ├── id_model
+    │   │       │   ├── id_revision
+    │   │       │   ├── id_serial_short
+    │   │       │   └── id_wwn
+    │   │       ├── fs
+    │   │       │   ├── btrfs_devid
+    │   │       │   ├── btrfs_dev_size
+    │   │       │   ├── btrfs_dev_used
+    │   │       │   ├── id_btrfs_ready
+    │   │       │   ├── id_fs_type
+    │   │       │   ├── id_fs_usage
+    │   │       │   ├── id_fs_uuid
+    │   │       │   └── id_fs_uuid_sub
+    │   │       ├── mounted
+    │   │       └── path
+    │   ├── ready-by-devid
+    │   │   └── 2
+    │   ├── state
+    │   ├── total
+    │   └── uuid
+    └── e33dc9e4-a24c-4f38-a5b7-aaa6f8abf952
+        ├── missing
+        ├── ready
+        │   └── 1
+        │       ├── disk
+        │       │   ├── id_ata_rotation_rate_rpm
+        │       │   ├── id_ata_sata
+        │       │   ├── id_ata_sata_signal_rate_gen1
+        │       │   ├── id_ata_sata_signal_rate_gen2
+        │       │   ├── id_model
+        │       │   ├── id_revision
+        │       │   ├── id_serial_short
+        │       │   └── id_wwn
+        │       ├── fs
+        │       │   ├── btrfs_devid
+        │       │   ├── btrfs_dev_size
+        │       │   ├── btrfs_dev_used
+        │       │   ├── id_btrfs_ready
+        │       │   ├── id_fs_type
+        │       │   ├── id_fs_usage
+        │       │   ├── id_fs_uuid
+        │       │   └── id_fs_uuid_sub
+        │       ├── mounted
+        │       └── path
+        ├── ready-by-devid
+        │   └── 1
+        ├── state
+        ├── total
+        ├── usage
+        │   ├── data
+        │   ├── metadata
+        │   └── systemdata
+        └── uuid
+
+34 directories, 115 files
+```
