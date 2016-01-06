@@ -106,7 +106,7 @@ root@winsuntech:/run/mininas/dvm# tree
 23 directories, 38 files
 ```
 
-Expanded (All Symlinks Followed)
+### Expanded (All Symlinks Followed)
 
 ```
 root@winsuntech:/mnt/snapshot# tree
