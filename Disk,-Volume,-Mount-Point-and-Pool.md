@@ -49,7 +49,7 @@ mininas_pool_disable <pool number>
 eg: mininas_pool_disable 1
 ```
 
-* <pool number>: 如果不写，默认为1；
+* pool number: 如果不写，默认为1；
 
 禁用一个Pool。
 
