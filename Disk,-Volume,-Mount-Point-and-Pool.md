@@ -35,6 +35,9 @@ Chassis data defines mapping from chassis slot number to system bus connectivity
 ## Run-time Data
 
 ### Tree View
+
+First, created a volume with both sda and sdb, then forcefully created a new volume with only sda.
+
 ```
 root@winsuntech:/run/mininas/dvm# tree
 .
@@ -69,10 +72,12 @@ root@winsuntech:/run/mininas/dvm# tree
 │   └── 1
 │       ├── autostart
 │       ├── enabled
+│       ├── mounted
 │       ├── mountpoint
 │       ├── root -> /mnt/winsun
 │       ├── type
-│       └── uuid
+│       ├── uuid
+│       └── volume -> /run/mininas/dvm/volumes/e33dc9e4-a24c-4f38-a5b7-aaa6f8abf952
 └── volumes
     ├── 63c3ee3d-f6e1-4049-b3b2-ba9bfba00077
     │   ├── missing
@@ -97,4 +102,6 @@ root@winsuntech:/run/mininas/dvm# tree
         │   ├── metadata
         │   └── systemdata
         └── uuid
+
+23 directories, 38 files
 ```
