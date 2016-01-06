@@ -1,4 +1,9 @@
-# Persistent Data
+# The Model
+(TBD)
+
+# Directory Structure
+
+## Persistent Data
 
 ```
 /etc/mininas/data/dvm$ tree
@@ -11,7 +16,7 @@
 │       └── unitname       <-- systemd unit file name, such as mnt-1, which means /mnt/1
 └── volumes
 ```
-# Chassis Data
+## Chassis Data
 
 Chassis data defines mapping from chassis slot number to system bus connectivity.
 
@@ -27,3 +32,4 @@ Chassis data defines mapping from chassis slot number to system bus connectivity
         └── 2
 ```
 
+## Run-time Data
