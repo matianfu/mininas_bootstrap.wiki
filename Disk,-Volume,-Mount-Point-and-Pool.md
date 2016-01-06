@@ -33,3 +33,68 @@ Chassis data defines mapping from chassis slot number to system bus connectivity
 ```
 
 ## Run-time Data
+
+### Tree View
+```
+root@winsuntech:/run/mininas/dvm# tree
+.
+├── chassis
+│   ├── 1
+│   │   ├── disk -> /etc/mininas/data/dvm/disks/WDC_WD5000AAKX-08U6AA0_WD-WCC2E2LH8JRX
+│   │   ├── fs
+│   │   │   ├── btrfs_devid
+│   │   │   ├── btrfs_dev_size
+│   │   │   ├── btrfs_dev_used
+│   │   │   ├── id_btrfs_ready
+│   │   │   ├── id_fs_type
+│   │   │   ├── id_fs_usage
+│   │   │   ├── id_fs_uuid
+│   │   │   └── id_fs_uuid_sub
+│   │   ├── mounted
+│   │   └── path
+│   └── 2
+│       ├── disk -> /etc/mininas/data/dvm/disks/WDC_WD5000AAKX-60U6AA0_WD-WCC2E4JRRYN1
+│       ├── fs
+│       │   ├── btrfs_devid
+│       │   ├── btrfs_dev_size
+│       │   ├── btrfs_dev_used
+│       │   ├── id_btrfs_ready
+│       │   ├── id_fs_type
+│       │   ├── id_fs_usage
+│       │   ├── id_fs_uuid
+│       │   └── id_fs_uuid_sub
+│       ├── mounted
+│       └── path
+├── pools
+│   └── 1
+│       ├── autostart
+│       ├── enabled
+│       ├── mountpoint
+│       ├── root -> /mnt/winsun
+│       ├── type
+│       └── uuid
+└── volumes
+    ├── 63c3ee3d-f6e1-4049-b3b2-ba9bfba00077
+    │   ├── missing
+    │   │   └── 1
+    │   ├── ready
+    │   │   └── 2 -> /run/mininas/dvm/chassis/2
+    │   ├── ready-by-devid
+    │   │   └── 2
+    │   ├── state
+    │   ├── total
+    │   └── uuid
+    └── e33dc9e4-a24c-4f38-a5b7-aaa6f8abf952
+        ├── missing
+        ├── ready
+        │   └── 1 -> /run/mininas/dvm/chassis/1
+        ├── ready-by-devid
+        │   └── 1
+        ├── state
+        ├── total
+        ├── usage
+        │   ├── data
+        │   ├── metadata
+        │   └── systemdata
+        └── uuid
+```
