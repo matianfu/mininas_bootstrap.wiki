@@ -9,8 +9,8 @@ mininas_pool_make_volume -p <pool number> -d <data mode> <slot number, 1..n>
 eg: mininas_pool_make_volume -d single 1 2
 ```
 
--d : 指定数据模式，可选single或者raid1；
--p : 指定pool编号，不写默认为1；
+* -d : 指定数据模式，可选single或者raid1；
+* -p : 指定pool编号，不写默认为1；
 
 该命令需要此时Pool没有mount；
 
@@ -24,8 +24,7 @@ mininas_pool_add_device -p <pool number> <slot number, 1..n>
 eg: mininas_pool_add_device 1 2
 ```
 
--p: 指定pool编号，不写默认1
-
+* -p: 指定pool编号，不写默认1
 
 `mininas_pool_remove_device`
 
@@ -39,10 +38,10 @@ eg: mininas_pool_replace -r '1 2' 3 4
 eg: mininas_pool_replace -r "1 2" 3 4
 ```
 
--p: 指定pool number，不写缺省为1
--r: 指定被替换的磁盘的devid，注意不是slot number或者其他id，此时只有devid可用，在volume的missing文件夹内，是文件夹名或者符号链名（如果是符号链，指向的是文件夹）
+* -p: 指定pool number，不写缺省为1
+* -r: 指定被替换的磁盘的devid，注意不是slot number或者其他id，此时只有devid可用，在volume的missing文件夹内，是文件夹名或者符号链名（如果是符号链，指向的是文件夹）
 
-单双引号均可.
+单双引号均可，中间的数字用空格分割；
 
 ```
 mininas_pool_disable <pool number>
@@ -50,7 +49,7 @@ mininas_pool_disable <pool number>
 eg: mininas_pool_disable 1
 ```
 
-<pool number>: 如果不写，默认为1；
+* <pool number>: 如果不写，默认为1；
 
 禁用一个Pool。
 
