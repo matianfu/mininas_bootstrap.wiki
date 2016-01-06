@@ -11,5 +11,19 @@
 │       └── unitname       <-- systemd unit file name, such as mnt-1, which means /mnt/1
 └── volumes
 ```
-# Device Data
+# Chassis Data
+
+Chassis data defines mapping from chassis slot number to system bus connectivity.
+
+```
+/etc/mininas/chassis$ tree
+.
+└── static
+    ├── ata
+    │   ├── 1              <-- something like "/devices/pci0000:00/0000:00:0e.0/ata1"
+    │   └── 2
+    └── usb
+        ├── 1
+        └── 2
+```
 
