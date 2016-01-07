@@ -154,8 +154,8 @@ root@winsuntech:/run/mininas/dvm# tree
         │   └── 1 -> /run/mininas/dvm/chassis/1
         ├── ready-by-devid
         │   └── 1
-        ├── state
-        ├── total
+        ├── state                                            -----------(ready,missing,mismatch)
+        ├── total                                            -----------number of disks
         ├── usage
         │   ├── data                                         -----------volume type like(single,raid1……)
         │   ├── metadata
