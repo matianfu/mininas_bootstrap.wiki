@@ -127,15 +127,15 @@ root@winsuntech:/run/mininas/dvm# tree
 │       │   └── id_fs_uuid_sub
 │       ├── mounted
 │       └── path
-├── pools
+├── pools                                                   ---------access point
 │   └── 1
 │       ├── autostart
 │       ├── enabled
 │       ├── mounted
 │       ├── mountpoint
 │       ├── root -> /mnt/winsun
-│       ├── type
-│       ├── uuid
+│       ├── type                                            ---------filesystem type,can be disappeared if no pools
+│       ├── uuid                                            ---------volume uuid, can be disappeared if no pools
 │       └── volume -> /run/mininas/dvm/volumes/e33dc9e4-a24c-4f38-a5b7-aaa6f8abf952
 └── volumes
     ├── 63c3ee3d-f6e1-4049-b3b2-ba9bfba00077
@@ -157,7 +157,7 @@ root@winsuntech:/run/mininas/dvm# tree
         ├── state
         ├── total
         ├── usage
-        │   ├── data
+        │   ├── data                                         -----------volume type like(single,raid1……)
         │   ├── metadata
         │   └── systemdata
         └── uuid
