@@ -75,6 +75,19 @@ initially **disabled** after installation. (__post_install, basic files)
 
 ## initial_pool_refresh
 
+```
+[Unit]
+Description=Initial DVM Pool Refresh
 
+After=mnt-1.mount
+Before=mininas.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/mininas_pool_refresh
+
+[Install]
+WantedBy=multi-user.target
+```
 
 
