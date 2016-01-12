@@ -37,7 +37,7 @@
   force user = admin
   force group = smbshare001
 
-  write list = +smbshareuser
+  write list = +users
 
 [group-rw-other-ro-without-guest]
   comment = nothing
