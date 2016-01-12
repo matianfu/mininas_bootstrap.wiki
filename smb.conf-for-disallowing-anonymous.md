@@ -47,6 +47,7 @@
   force group = smbshare003
 
   write list = +smbshare003
+  valid users = +users
 
 [group-rw-group-ro]
   comment = nothing
